@@ -23,14 +23,14 @@ For a detailed explanation of each component and how they interact, see [ARCHITE
          │                       │                       │
          │ 1. Deposit Collateral │                       │
          ├──────────────────────→│                       │
-         │                       │ 2. Mint Tokens       │
+         │                       │ 2. Mint Tokens        │
          │                       ├──────────────────────→│
          │                       │                       │
          │ 3. Liquidation Check  │                       │
          │←──────────────────────┤                       │
          │                       │                       │
     ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-    │ Chainlink Oracles│    │  Price Feeds    │    │   Liquidation   │
+    │Chainlink Oracles│    │  Price Feeds    │    │   Liquidation   │
     │                 │    │                 │    │   Mechanism     │
     └─────────────────┘    └─────────────────┘    └─────────────────┘
 ```
